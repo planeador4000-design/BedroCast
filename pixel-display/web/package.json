@@ -1,0 +1,12 @@
+{
+  "name": "pixel-display-bridge",
+  "version": "1.0.0",
+  "description": "Servidor puente entre la web de control de Pixel Display y Minecraft Bedrock (via /connect).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

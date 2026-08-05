@@ -1,0 +1,405 @@
+{
+  "format_version": "1.10.0",
+  "render_controllers": {
+    "controller.render.pixeldisplay.pixel_0_0": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_0_0": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c0') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c0') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c0'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_0_1": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_0_1": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c1') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c1') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c1'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_0_2": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_0_2": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c2') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c2') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c2'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_0_3": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_0_3": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c3') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c3') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c3'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_1_0": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_1_0": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c4') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c4') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c4'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_1_1": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_1_1": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c5') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c5') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c5'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_1_2": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_1_2": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c6') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c6') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c6'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_1_3": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_1_3": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c7') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c7') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c7'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_2_0": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_2_0": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c8') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c8') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c8'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_2_1": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_2_1": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c9') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c9') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c9'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_2_2": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_2_2": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c10') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c10') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c10'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_2_3": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_2_3": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c11') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c11') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c11'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_3_0": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_3_0": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c12') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c12') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c12'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_3_1": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_3_1": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c13') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c13') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c13'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_3_2": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_3_2": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c14') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c14') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c14'), 256) / 255",
+        "a": 1.0
+      }
+    },
+    "controller.render.pixeldisplay.pixel_3_3": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "px_3_3": true
+        }
+      ],
+      "overlay_color": {
+        "r": "math.mod(math.floor(query.property('pixeldisplay:c15') / 65536), 256) / 255",
+        "g": "math.mod(math.floor(query.property('pixeldisplay:c15') / 256), 256) / 255",
+        "b": "math.mod(query.property('pixeldisplay:c15'), 256) / 255",
+        "a": 1.0
+      }
+    }
+  }
+}

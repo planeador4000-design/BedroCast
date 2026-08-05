@@ -1,0 +1,194 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "pixeldisplay:pixel_display",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false,
+      "properties": {
+        "pixeldisplay:c0": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c1": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c2": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c3": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c4": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c5": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c6": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c7": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c8": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c9": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c10": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c11": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c12": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c13": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c14": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        },
+        "pixeldisplay:c15": {
+          "client_sync": true,
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 16777215
+        }
+      }
+    },
+    "component_groups": {},
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "pixeldisplay_display",
+          "inanimate"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 1.0,
+        "height": 1.0
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": true
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:health": {
+        "value": 1,
+        "max": 1
+      },
+      "minecraft:damage_sensor": {
+        "triggers": {
+          "cause": "all",
+          "deals_damage": false
+        }
+      },
+      "minecraft:fire_immune": true,
+      "minecraft:persistent": {},
+      "minecraft:can_climb": false,
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      }
+    }
+  }
+}

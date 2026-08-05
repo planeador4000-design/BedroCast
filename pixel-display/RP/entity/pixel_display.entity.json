@@ -1,0 +1,36 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pixeldisplay:pixel_display",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pixel_display"
+      },
+      "geometry": {
+        "default": "geometry.pixeldisplay.pixel_display"
+      },
+      "render_controllers": [
+        "controller.render.pixeldisplay.pixel_0_0",
+        "controller.render.pixeldisplay.pixel_0_1",
+        "controller.render.pixeldisplay.pixel_0_2",
+        "controller.render.pixeldisplay.pixel_0_3",
+        "controller.render.pixeldisplay.pixel_1_0",
+        "controller.render.pixeldisplay.pixel_1_1",
+        "controller.render.pixeldisplay.pixel_1_2",
+        "controller.render.pixeldisplay.pixel_1_3",
+        "controller.render.pixeldisplay.pixel_2_0",
+        "controller.render.pixeldisplay.pixel_2_1",
+        "controller.render.pixeldisplay.pixel_2_2",
+        "controller.render.pixeldisplay.pixel_2_3",
+        "controller.render.pixeldisplay.pixel_3_0",
+        "controller.render.pixeldisplay.pixel_3_1",
+        "controller.render.pixeldisplay.pixel_3_2",
+        "controller.render.pixeldisplay.pixel_3_3"
+      ],
+      "enable_attachables": false
+    }
+  }
+}

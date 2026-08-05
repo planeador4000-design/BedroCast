@@ -1,0 +1,20 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Pixel Display [RP]",
+    "description": "Recursos visuales (geometría, render controller, entidad cliente) del addon Pixel Display.",
+    "uuid": "6f2a1e3c-6b4a-4b2a-9d1e-1a2b3c4d5e11",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 130]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "6f2a1e3c-6b4a-4b2a-9d1e-1a2b3c4d5e12",
+      "version": [1, 0, 0]
+    }
+  ],
+  "metadata": {
+    "authors": ["Roud"]
+  }
+}

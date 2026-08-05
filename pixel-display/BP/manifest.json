@@ -1,0 +1,37 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Pixel Display [BP]",
+    "description": "Fase 1: paso 1 de un sistema de pantallas programables. Sincroniza el color de bloques Pixel Display desde una fuente externa (web).",
+    "uuid": "6f2a1e3c-6b4a-4b2a-9d1e-1a2b3c4d5e01",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 130]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "6f2a1e3c-6b4a-4b2a-9d1e-1a2b3c4d5e02",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "6f2a1e3c-6b4a-4b2a-9d1e-1a2b3c4d5e03",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.19.0"
+    },
+    {
+      "uuid": "6f2a1e3c-6b4a-4b2a-9d1e-1a2b3c4d5e11",
+      "version": [1, 0, 0]
+    }
+  ],
+  "metadata": {
+    "authors": ["Roud"]
+  }
+}

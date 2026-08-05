@@ -1,0 +1,461 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.pixeldisplay.pixel_display",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 5,
+        "visible_bounds_height": 5,
+        "visible_bounds_offset": [
+          0,
+          2,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "px_0_0",
+          "parent": "root",
+          "pivot": [
+            -6.0,
+            14.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.0,
+                12,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_0_1",
+          "parent": "root",
+          "pivot": [
+            -2.0,
+            14.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                12,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_0_2",
+          "parent": "root",
+          "pivot": [
+            2.0,
+            14.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0.0,
+                12,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_0_3",
+          "parent": "root",
+          "pivot": [
+            6.0,
+            14.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4.0,
+                12,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_1_0",
+          "parent": "root",
+          "pivot": [
+            -6.0,
+            10.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.0,
+                8,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_1_1",
+          "parent": "root",
+          "pivot": [
+            -2.0,
+            10.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                8,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_1_2",
+          "parent": "root",
+          "pivot": [
+            2.0,
+            10.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0.0,
+                8,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_1_3",
+          "parent": "root",
+          "pivot": [
+            6.0,
+            10.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4.0,
+                8,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_2_0",
+          "parent": "root",
+          "pivot": [
+            -6.0,
+            6.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.0,
+                4,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_2_1",
+          "parent": "root",
+          "pivot": [
+            -2.0,
+            6.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                4,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_2_2",
+          "parent": "root",
+          "pivot": [
+            2.0,
+            6.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0.0,
+                4,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_2_3",
+          "parent": "root",
+          "pivot": [
+            6.0,
+            6.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4.0,
+                4,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_3_0",
+          "parent": "root",
+          "pivot": [
+            -6.0,
+            2.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.0,
+                0,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_3_1",
+          "parent": "root",
+          "pivot": [
+            -2.0,
+            2.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                0,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_3_2",
+          "parent": "root",
+          "pivot": [
+            2.0,
+            2.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0.0,
+                0,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "px_3_3",
+          "parent": "root",
+          "pivot": [
+            6.0,
+            2.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4.0,
+                0,
+                -0.5
+              ],
+              "size": [
+                4,
+                4,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
